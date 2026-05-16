@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Scryfall Auto Filter</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <h1>Scryfall Auto Filter</h1>
+    <label class="toggle" title="Enable or disable all auto-filters">
+      <input type="checkbox" id="global-toggle" checked>
+      <span class="toggle-track"></span>
+      <span class="toggle-label">Enabled</span>
+    </label>
+  </header>
+
+  <main>
+    <ul id="filter-list" aria-label="Saved filters"></ul>
+
+    <form id="add-filter-form" autocomplete="off">
+      <input
+        type="text"
+        id="new-filter-input"
+        placeholder="e.g. format:standard"
+        aria-label="New filter"
+        spellcheck="false"
+      >
+      <button type="submit">Add</button>
+    </form>
+
+    <p class="hint">
+      Filters are appended to every search unless already present in the query.
+      <a href="https://scryfall.com/docs/syntax" target="_blank" rel="noopener">Syntax reference</a>
+    </p>
+  </main>
+
+  <script src="popup.js"></script>
+</body>
+</html>

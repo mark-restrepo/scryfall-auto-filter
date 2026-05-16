@@ -1,0 +1,25 @@
+.saf-ghost {
+  position: absolute;
+  z-index: 99999;
+  pointer-events: none;
+  overflow: hidden;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+}
+
+.saf-ghost-scroller {
+  display: inline-flex;
+  align-items: center;
+  white-space: pre;
+  flex-shrink: 0;
+}
+
+.saf-ghost-mirror {
+  white-space: pre;
+}
+
+.saf-ghost-text {
+  white-space: pre;
+  opacity: 0.4;
+}
