@@ -5,7 +5,11 @@
   "description": "Automatically appends saved filters to Scryfall searches.",
   "browser_specific_settings": {
     "gecko": {
-      "id": "scryfall-auto-filter@restrepogmark"
+      "id": "scryfall-auto-filter@restrepogmark",
+      "data_collection_permissions": {
+        "required": [],
+        "optional": []
+      }
     }
   },
   "permissions": ["storage"],
