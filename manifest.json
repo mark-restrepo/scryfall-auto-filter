@@ -7,7 +7,7 @@
     "gecko": {
       "id": "scryfall-auto-filter@restrepogmark",
       "data_collection_permissions": {
-        "required": [],
+        "required": ["none"],
         "optional": []
       }
     }
