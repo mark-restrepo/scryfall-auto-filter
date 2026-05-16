@@ -3,6 +3,11 @@
   "name": "Scryfall Auto Filter",
   "version": "1.0.0",
   "description": "Automatically appends saved filters to Scryfall searches.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "scryfall-auto-filter@restrepogmark"
+    }
+  },
   "permissions": ["storage"],
   "host_permissions": ["*://*.scryfall.com/*"],
   "content_scripts": [
